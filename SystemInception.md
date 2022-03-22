@@ -2,6 +2,11 @@
 The System Inception Model provides a high level view of the Thneed_Read System. 
 The Model encompasses the initial requirements model, risk analysis, technology plan, security assessment, and architecture for the system. 
 
+- [Thneed_Read - System Inception Model](#thneed_read---system-inception-model)
+  - [Requirements Model](#requirements-model)
+    - [Product Users](#product-users)
+    - [Backlog](#backlog)
+
 ## Requirements Model
 ### Product Users
 | User | Description |
@@ -10,3 +15,16 @@ The Model encompasses the initial requirements model, risk analysis, technology 
 | Premium User |
 | Advertiser |
 | Administrator |
+
+### Backlog
+| Label | User Story |
+| ----- | ---------- |
+| Evaluate Tree | As a user, I would like to evaluate the value from a tree so that I can determine the monetary value for the tree |
+| Input Lumber | As a user, I would like to input the sizes and cuts of lumber so that I can use the raw materials from a scanned tree. |
+| Unit Conversion | As a user, I need a way to convert the units of measurement in the app so that I can see the amount of raw materials using metric or imperial units. |
+| Market Metrics | As a premium user, I need a view of the current market so I can know when the best time to sell will be. |
+| Analytics | As an administrator, I need a way to see statistics for how our app is being using so I can keep people using our app. |
+| Advertisments | As an advertiser, I need a way to upload an advertisment so that I can promote my business inside of the app. |
+| Store Scans | As a user, I need a way to store trees that I have scanned so that I don't need to scan a tree every time I would like to view the details on that tree. Normal users can store a limited number of trees, while premium users can store an umlimited number of trees at a time. |
+| Mark Chopped Trees | As a user, I need a way to mark a tree as chopped down so that I can differentiate between trees that alive and those that have been fully utilized. |
+| Personal Statistics | As a user, I need a way to see personal statistics so that I can know at a glance how much raw materials I have produced. |
