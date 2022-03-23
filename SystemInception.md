@@ -6,15 +6,22 @@ The Model encompasses the initial requirements model, risk analysis, technology 
   - [Requirements Model](#requirements-model)
     - [Product Users](#product-users)
     - [Backlog](#backlog)
+    - [Use Case Diagram](#use-case-diagram)
+  - [Technology Plan](#technology-plan)
+  - [Risk Analysis](#risk-analysis)
+  - [Effort Estimation](#effort-estimation)
+    - [Normal Effort Calculation](#normal-effort-calculation)
+    - [Effort Estimation](#effort-estimation-1)
+  - [Initial Architecture](#initial-architecture) 
 
 ## Requirements Model
 ### Product Users
 | User | Description |
 | ---- | ----------- |
-| User | 
-| Premium User |
-| Advertiser |
-| Administrator |
+| User |  |
+| Premium User |  |
+| Advertiser |  |
+| Administrator |  |
 
 ### Backlog
 | Label | User Story |
@@ -28,3 +35,15 @@ The Model encompasses the initial requirements model, risk analysis, technology 
 | Store Scans | As a user, I need a way to store trees that I have scanned so that I don't need to scan a tree every time I would like to view the details on that tree. Normal users can store a limited number of trees, while premium users can store an umlimited number of trees at a time. |
 | Mark Chopped Trees | As a user, I need a way to mark a tree as chopped down so that I can differentiate between trees that alive and those that have been fully utilized. |
 | Personal Statistics | As a user, I need a way to see personal statistics so that I can know at a glance how much raw materials I have produced. |
+
+### Use Case Diagram
+
+## Technology Plan
+
+## Risk Analysis
+
+## Effort Estimation
+### Normal Effort Calculation
+### Effort Estimation
+
+## Initial Architecture
