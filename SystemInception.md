@@ -37,8 +37,13 @@ The Model encompasses the initial requirements model, risk analysis, technology 
 | Personal Statistics | As a user, I need a way to see personal statistics so that I can know at a glance how much raw materials I have produced. |
 
 ### Use Case Diagram
+The following diagram provides a graphical depiction of the Thneed-Read App requirement model. Functional requirements are represented using a white background and non-functional requirements are represented using a yellow background.
+
+![Use Case Diagram](Images/csci_371_thneed_read_use_case_diagram.png "Use Case Diagram")
 
 ## Technology Plan
+| Technology | Experience Rating |
+| ---------- | ----------------- |
 
 ## Risk Analysis
 
