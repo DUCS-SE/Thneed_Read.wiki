@@ -35,6 +35,19 @@ The Model encompasses the initial requirements model, risk analysis, technology 
 | Store Scans | As a user, I need a way to store trees that I have scanned so that I don't need to scan a tree every time I would like to view the details on that tree. Normal users can store a limited number of trees, while premium users can store an umlimited number of trees at a time. |
 | Mark Chopped Trees | As a user, I need a way to mark a tree as chopped down so that I can differentiate between trees that alive and those that have been fully utilized. |
 | Personal Statistics | As a user, I need a way to see personal statistics so that I can know at a glance how much raw materials I have produced. |
+| Pre-cut | As a user, I want to be able to input data on wood I already have and get an estimate on how much its worth. |
+| Aesthetic Evaluation | As a user, I want to be able to evaluate the aesthetic qualities of a tree so that I can more accurately evaluate the value of a tree. |
+| Tree Collection | |
+| Projected Growth | As a premium user I want to be able to project future growth and estimate the future value of trees in my collection to help me determine the correct time to harvest. |
+| Offer Tree Service | As an advertiser I want to be able to offer my services to users and premium users so that I can find new clients. |
+| Assess Risk | As a premium user I want to be able to asses the risk of the tree not containing the projected cuts of lumber or value so that I can better assess the potential downside of harvesting a tree. |
+| Moderate Advertisement | As an administrator I need to be able to moderate advertisements so that I can protect users from fraud or inappropriate material. |
+| Target Advertisement | As an advertiser I need to be able to target my advertisement to users or premium users as well a types, location, and sizes of jobs so that I can find the clients that suit my business best. |
+| Resetting Account | As an administrator I need to be able to assist clients, premium clients and advertisers in resetting their accounts so that we can assist them in account recovery so that they can have the best experience possible. |
+| Authenticate Securely | As a user, premium user advertiser, or administrator I need to authenticate securely to the service so that no malicious or fraudulent actors can impersonate me or the people I do business with. |
+| Profile Information | As a user, premium user, advertiser, or administrator I need to be able to store profile information so that my interactions with other participants of the service is made easier and more concise. |
+| Direct Message | As a user, premium user, advertiser, or administrator I need to be able to direct message other users to be able to interact or do business with them privately. |
+| Pay for Services | As a premium user or advertiser I need to be able to pay for my service from the app so that it is as painless as possible. |
 
 ### Use Case Diagram
 The following diagram provides a graphical depiction of the Thneed-Read App requirement model. Functional requirements are represented using a white background and non-functional requirements are represented using a yellow background.
