@@ -58,6 +58,8 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 | Technology | Experience Rating |
 | ---------- | ----------------- |
 | ---------- | ----------------- |
+| ---------- | ----------------- |
+| ---------- | ----------------- |
 
 
 ## Risk Analysis
