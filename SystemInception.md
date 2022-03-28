@@ -52,7 +52,7 @@ The Model encompasses the initial requirements model, risk analysis, technology 
 ### Use Case Diagram
 The following diagram provides a graphical depiction of the Thneed-Read App requirement model. Functional requirements are represented using a white background and non-functional requirements are represented using a yellow background.
 
-<img src="Images/csci_371_thneed_read_use_case_diagram.png" alt="Use Case Diagram" width=500/>
+<img src="Images/csci_371_thneed_read_use_case_diagram.png" alt="Use Case Diagram" width=512/>
 <!-- ![Use Case Diagram](Images/csci_371_thneed_read_use_case_diagram.png "Use Case Diagram") -->
 
 ## Technology Plan
