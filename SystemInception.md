@@ -57,6 +57,7 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 ## Technology Plan
 | Technology | Experience Rating |
 | ---------- | ----------------- |
+| ---------- | ----------------- |
 
 
 ## Risk Analysis
