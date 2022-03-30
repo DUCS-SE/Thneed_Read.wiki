@@ -73,6 +73,8 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 ## Risk Analysis
 
 ## Effort Estimation
+| Screens/Reports | Complexity | Object Points | Notes |
+| Scan Tree | Simple | 1 | Screen will be camera view for user to take picture(s) of a tree |
 ### Normal Effort Calculation
 ### Effort Estimation
 
