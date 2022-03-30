@@ -37,7 +37,7 @@ The Model encompasses the initial requirements model, risk analysis, technology 
 | Personal Statistics | As a free user, I need a way to see personal statistics so that I can know at a glance how much raw materials I have produced. |
 | Pre-cut | As a free user, I want to be able to input data on wood I already have and get an estimate on how much its worth. |
 | Aesthetic Evaluation | As a free user, I want to be able to evaluate the aesthetic qualities of a tree so that I can more accurately evaluate the value of a tree. |
-| Tree Collection | |
+| Tree Collection | As a premium user I want to be able to manage my collection of current and former trees.|
 | Projected Growth | As a premium user I want to be able to project future growth and estimate the future value of trees in my collection to help me determine the correct time to harvest. |
 | Offer Tree Service | As an advertiser I want to be able to offer my services to users and premium users so that I can find new clients. |
 | Assess Risk | As a premium user I want to be able to asses the risk of the tree not containing the projected cuts of lumber or value so that I can better assess the potential downside of harvesting a tree. |
@@ -73,12 +73,9 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 ## Risk Analysis
 
 ## Effort Estimation
-| Screens | Complexity | Object Points | Notes|
-| ------- | ---------- | ------------- | ---- |
+| Screens/Reports | Complexity | Object Points | Notes|
+| --------------- | ---------- | ------------- | ---- |
 | Scan Tree | Simple | 1 | Screen will be camera view for user to take picture(s) of a tree |
-| Input Lumber | Simple | 1 | Screen will have fields for input, used in tree evaluation |
-| Direct Message | Simple | 1 | Screen will display of text between users | 
-| Advertisements | Simple | 1 | Screen will have fields for image and text input | 
 ### Normal Effort Calculation
 ### Effort Estimation
 
