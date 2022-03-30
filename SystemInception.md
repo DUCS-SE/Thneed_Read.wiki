@@ -46,7 +46,7 @@ The Model encompasses the initial requirements model, risk analysis, technology 
 | Resetting Account | As an administrator I need to be able to assist clients, premium clients and advertisers in resetting their accounts so that we can assist them in account recovery so that they can have the best experience possible. |
 | Authenticate Securely | As a free user, premium user advertiser, or administrator I need to authenticate securely to the service so that no malicious or fraudulent actors can impersonate me or the people I do business with. |
 | Profile Information | As a free user, premium user, advertiser, or administrator I need to be able to store profile information so that my interactions with other participants of the service is made easier and more concise. |
-| Direct Message | As a user, premium user, advertiser, or administrator I need to be able to direct message other users to be able to interact or do business with them privately. |
+| Direct Message | As a free user, premium user, advertiser, or administrator I need to be able to direct message other users to be able to interact or do business with them privately. |
 | Pay for Services | As a premium user or advertiser I need to be able to pay for my service from the app so that it is as painless as possible. |
 
 ### Use Case Diagram
