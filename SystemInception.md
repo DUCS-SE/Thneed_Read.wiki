@@ -76,7 +76,7 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 | Screens/Reports | Complexity | Object Points | Notes|
 | --------------- | ---------- | ------------- | ---- |
 | Scan Tree | Simple | 1 | Screen will be camera view for user to take picture(s) of a tree |
-| Input Lumber | Simple | 1 Screen will have fields for input, used in tree evaluation |
+| Input Lumber | Simple | 1 | Screen will have fields for input, used in tree evaluation |
 | Direct Message | Simple | 1 | Screen will display of text between users | 
 | Advertisements | Simple | 1 | Screen will have field for image and text input |
 | Moderation | Medium | 2 | Screen will provide an admin with tools for administrative use |
