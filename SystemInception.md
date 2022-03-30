@@ -82,16 +82,19 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 | Moderation | Medium | 2 | Screen will provide an admin with tools for administrative use |
 | Payment | Medium | 2 | Screen will interface with a payment provider |
 | Input Pre-Cut | Simple | 1 | Screen will have fields for input, used for pre-cut lumber evaluation |
+| **Total Screens Object Points | | 9 | |
 | **Reports** |  |   |   |
 | Profile Info | Simple | 1 | Report will have text fields for user to see all info in application |
 | Tree Collections | Simple | 1 | Report will show trees the user has scanned | 
 | Market Metrics | Simple | 1 | Report will have test and graphical display for current metrics |
+| **Reports Object Points** | | 3 | |
 | **3GL Components** |  |  |  |
 | Projected Growth | Very Hard | 20 | Future predictions of tree value | 
 | Tree Evaluation | Very Hard | 20 | Estimation of tree value based off of images |
 | Aesthetic Evaluation | Hard | 10 | Estimation on how aesthetic the tree is |
 | Assess Risk | Hard | 10 | Assessment on volume of tree to compare with lumber sizes |
 | Payment Interactions | Hard | 10 | Interactions with a payment provider|
+| **Total 3GL Object Point** | 70 | | |
 | **Total Object Points** |  | 82 |  |
 
 
