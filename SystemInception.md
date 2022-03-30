@@ -32,7 +32,7 @@ The Model encompasses the initial requirements model, risk analysis, technology 
 | Market Metrics | As a premium user, I need a view of the current market so I can know when the best time to sell will be. |
 | Analytics | As an administrator, I need a way to see statistics for how our app is being using so I can keep people using our app. |
 | Advertisments | As an advertiser, I need a way to upload an advertisment so that I can promote my business inside of the app. |
-| Store Scans | As a user, I need a way to store trees that I have scanned so that I don't need to scan a tree every time I would like to view the details on that tree. Normal users can store a limited number of trees, while premium users can store an umlimited number of trees at a time. |
+| Store Scans | As a free user, I need a way to store trees that I have scanned so that I don't need to scan a tree every time I would like to view the details on that tree. Normal users can store a limited number of trees, while premium users can store an umlimited number of trees at a time. |
 | Mark Chopped Trees | As a free user, I need a way to mark a tree as chopped down so that I can differentiate between trees that alive and those that have been fully utilized. |
 | Personal Statistics | As a free user, I need a way to see personal statistics so that I can know at a glance how much raw materials I have produced. |
 | Pre-cut | As a free user, I want to be able to input data on wood I already have and get an estimate on how much its worth. |
