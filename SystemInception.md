@@ -82,9 +82,7 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 | Moderation | Medium | 2 | Screen will provide an admin with tools for administrative use |
 | Payment | Medium | 2 | Screen will interface with a payment provider |
 | Input Pre-Cut | Simple | 1 | Screen will have fields for input, used for pre-cut lumber evaluation |
-
-| Reports | Complexity | Object Points | Notes|
-| ------- | ---------- | ------------- | ---- |
+| Reports |  |   |   |
 | Profile Info | Simple | 1 | Report will have text fields for user to see all info in application |
 | Tree Collections | Simple | 1 | Report will show trees the user has scanned | 
 | Market Metrics | Simple | 1 | Report will have test and graphical display for current metrics |
