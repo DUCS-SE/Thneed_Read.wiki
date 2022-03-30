@@ -92,8 +92,7 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 | Aesthetic Evaluation | Hard | 10 | Estimation on how aesthetic the tree is |
 | Assess Risk | Hard | 10 | Assessment on volume of tree to compare with lumber sizes |
 | Payment Interactions | Hard | 10 | Interactions with a payment provider|
-|  |   |    | 
-| **Total Object Points** |  |   | 82 |
+| **Total Object Points** |  | 82 |  |
 
 
 **Total Object Points** 82 
