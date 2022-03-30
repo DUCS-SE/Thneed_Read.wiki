@@ -95,7 +95,6 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 | **Total Object Points** |  | 82 |  |
 
 
-**Total Object Points** 82 
 ### Normal Effort Calculation
 ### Effort Estimation
 
