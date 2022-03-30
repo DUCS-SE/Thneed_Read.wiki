@@ -86,7 +86,7 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 | Reports | Complexity | Object Points | Notes|
 | ------- | ---------- | ------------- | ---- |
 | Profile Info | Simple | 1 | Report will have text fields for user to see all info in application |
-| Tree Collections | Simple | Report will show trees the user has scanned | 
+| Tree Collections | Simple | 1 | Report will show trees the user has scanned | 
 | Market Metrics | Simple | 1 | Report will have test and graphical display for current metrics |
 ### Normal Effort Calculation
 ### Effort Estimation
