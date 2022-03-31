@@ -73,6 +73,8 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 ## Risk Analysis
 
 ## Effort Estimation
+
+### Normal Effort Calculation
 | Screens | Complexity | Object Points | Notes|
 | ------- | ---------- | ------------- | ---- |
 | Scan Tree | Simple | 1 | Screen will be camera view for user to take picture(s) of a tree |
@@ -83,7 +85,7 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 | Payment | Medium | 2 | Screen will interface with a payment provider |
 | Input Pre-Cut | Simple | 1 | Screen will have fields for input, used for pre-cut lumber evaluation |
 | **Total Screens Object Points** | | 9 | |
-| **Reports** |  |   |   |
+| **Reports** |  |  |  |
 | Profile Info | Simple | 1 | Report will have text fields for user to see all info in application |
 | Tree Collections | Simple | 1 | Report will show trees the user has scanned | 
 | Market Metrics | Simple | 1 | Report will have test and graphical display for current metrics |
@@ -97,8 +99,17 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 | **Total 3GL Object Point** | | 70 | |
 | **Total Object Points** |  | 82 |  |
 
-
-### Normal Effort Calculation
 ### Effort Estimation
+Assumptions
+- Productivity (PROD)
+  - PROD estimate is very low (4)
+  - Justification: Little to no experience with technologies in the technology plan.
+- No code reuse is anticipated os Adjusted Effort = Nominal Effort(NOP) = 82 object points
+- Effort Estimate in person months (PM)
+  - Effort(PM) = 82/4 = 20.5 PM
+- Effort in Calendar Schedule
+  - 4 Developers @ 6 hours per week
+  - 96 hours per month on the project
+  - 29.9 months - (140 hours/person month x 20.5 person month)/ 96 hours/month
 
 ## Initial Architecture
