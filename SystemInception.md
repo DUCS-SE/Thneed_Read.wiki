@@ -56,20 +56,6 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 <!-- ![Use Case Diagram](Images/csci_371_thneed_read_use_case_diagram.png "Use Case Diagram") -->
 
 ## Technology Plan
-| Technology | Experience Rating |
-| ---------- | ----------------- |
-| ---------- | ----------------- |
-| ---------- | ----------------- |
-| ---------- | ----------------- |
-| ---------- | ----------------- |
-| ---------- | ----------------- |
-| ---------- | ----------------- |
-| ---------- | ----------------- |
-| ---------- | ----------------- |
-| ---------- | ----------------- |
-| ---------- | ----------------- |
-
-## Technology Plan
 | **Technology** | **Experience Rating** |
 | -------------- | --------------------- |
 | **Phone App Technologies** |
@@ -92,6 +78,81 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 | Android Development Studio | Small Scale |
 
 ## Risk Analysis
+
+### Business Goals
+| **ID** | **Business Goal** | **Description** |
+| ------ | ----------------- | --------------- |
+| Bus-Mkt | Create a market for the Thneed Read application. | We will create a market for the Thneed Read application and generate a profit from it. To accomplish this we need to provide valuable tools and relationships to users and advertisers so that they can offload their trees to the global lumber market with a lower barrier of entry. |
+| Bus-Usrs | Users should be able to interact with the application clearly and intuitively. | Users should be able to successfully operate the application with minimal training and instruction. Where possible, the application should operate in ways in which the target users have had previous experience. Additionally, the application should present information to the user in the most accurate and understandable format possible. |
+| Bus-Advt | Create a successful ad space that contains the tools required for advertisers to identify potential clients and offer them services. | Advertisement is both a form of monetization as well as source of value for the other system users. Successfully connecting users with trees to users who are willing to harvest those trees is essential to the value proposition of Thnead Read. |
+| Bus-Val | To stratify users of the system into different groups and to monetize each group. | Every tier of Thneed Read user will have different needs and expectations.  The system should both provide value to each group and find ways to generate revenue from each group without destroying the overall value proposition of the system. |
+
+### Business Risks
+| **ID** | **Business Risk** | **Description** |
+| ------ | ----------------- | --------------- |
+| Bus-R-1 | The application fails to capture the requirements or implement correctly one or more of the essential services. | The essential services are the backbone of the application and a failure to capture and implement them correctly could destroy the value proposition of the system. This would negatively impact our stated business goals Bus-Mkt and Bus-Advt. |
+| Bus-R-2 | The alteration of 3rd party services could cause interruptions in application availability. | Third Party API’s and code libraries will be required to implement the essential services and to satisfy the goals of this project. A modification, without prior notice, of one or more of these services could negatively impact our ability to provide them to our users. |
+| Bus-R-3 | Failure or unintended behavior by the AI. | Large variations in the estimated material or value of a tree versus the actual material or value of said tree from the AI could result in reputational damage to the platform and negatively impact our ability to satisfy business goals Bus-Mkt and Bus-Advt. |
+| Bus-R-4 | The application does not satisfy the goal of deployment on all relevant platforms. | If the application does not function adequately on all relevant platforms or if it is not released on one of the major application stores then it could negatively impact our ability to satisfy business goals Bus-Mkt, Bus-Usrs and Bus-Advt and cause reputational harm to our business. |
+
+### Business Risk Ratings
+| **ID** | **Business Risks** | **Likelihood** | **Impact** | **Severity** |
+| ------ | ------------------ | -------------- | ---------- | ------------ |
+| Bus-R-1 | The application fails to capture the requirements or implement correctly one or more of the essential services. | M | M | M |
+| Bus-R-2 | The alteration of 3rd party services could cause interruptions in application availability. | M | H | M |
+| Bus-R-3 | Failure or unintended behavior by the AI. | M | H | M |
+| Bus-R-4 | The application does not satisfy the goal of deployment on all relevant platforms. | M | VH | H |
+| **Legend** |
+| Very High | VH |
+| High | H |
+| Medium | M |
+| Low | L |
+| Very Low | VL |
+
+### Technical Risks
+| **ID** | **Technical Risks** | **Likelihood** |
+| ------ | ------------------- | -------------- |
+| Tech-R-1 | Limited experience developing mobile apps. | VH |
+| Tech-R-2 | Limited experience in developing AI. | VH |
+| Tech-R-3 | Limited experience implementing third-party APIs. | H |
+| Tech-R-4 | Limited experience in developing secure software. | H |
+| Tech-R-5 | Wide scope of app makes testing very complicated. | H |
+| Tech-R-6 | Limited experience developing advertising space. | H |
+| Tech-R-7 | The application architecture, implementation, or chosen technologies cannot scale to meet demand. | M |
+| Tech-R-8 | The app is susceptible to cross-site scripting attack. | VH |
+| Tech-R-9 | The app is susceptible to a PITM attack. | M |
+| Tech-R-10 | The backend application is susceptible to a buffer overflow attack. | M |
+| Tech-R-11 | The database is susceptible to a SQL injection attack. | VH |
+
+### Technical Risk Severity
+| **ID** | **Technical Risk** | **Bus-Mkt** | **Bus-Usrs** | **Bus-Advt** | **Bus-Val** |
+| ------ | ------------------ | ----------- | ------------ | ------------ | ----------- |
+| Tech-R-1 | Limited experience developing mobile applications. | M | VH | H | H |
+| Tech-R-2 | Limited experience in developing AI. | H | - | - | VH |
+| Tech-R-3 | Limited experience implementing third-party APIs. | M | - | - | M |
+| Tech-R-4 | Limited experience in developing secure software. | H | - | - | H |
+| Tech-R-5 | Wide scope of app makes testing very complicated. | - | M | H | - |
+| Tech-R-6 | Limited experience developing advertising space. | - | H | VH | H |
+| Tech-R-7 | The application architecture, implementation, or chosen technologies cannot scale to meet demand. | H | - | L | - |
+| Tech-R-8 | The app is susceptible to cross-site scripting attack. | M | - | - | M |
+| Tech-R-9 | The app is susceptible to a PITM attack. | H | - | - | H |
+| Tech-R-10 | The backend application is susceptible to a buffer overflow attack. | H | - | - | H |
+| Tech-R-11 | The database is susceptible to a SQL injection attack. | VH | - | - | H |
+
+### Mitigation Strategy
+| **ID** | **Technical Risk** | **Mitigation** |
+| ------ | ------------------ | -------------- |
+| Tech-R-1 | Limited experience developing mobile applications. | Choose widely used tools and technologies to help ease the process of finding help and learning new technologies. |
+| Tech-R-2 | Limited experience in developing AI. | Partner with AI companies who have specialties in this area and can provide us AI services. |
+| Tech-R-3 | Limited experience implementing third-party APIs. | Try to use API services from as few different sources so that the services we do use are more standardized. |
+| Tech-R-4 | Limited experience in developing secure software. | Budget extra time to deal with developing and testing security. |
+| Tech-R-5 | Wide scope of app makes testing very complicated. | Partner with vendors where possible to make sure the scope of our project is achievable. |
+| Tech-R-6 | Limited experience developing advertising space. | Set aside time for training and study how other industries use the data they generate to target potential customers. |
+| Tech-R-7 | The application architecture, implementation, or chosen technologies cannot scale to meet demand. | Build tools to generate realistic traffic and help test the limits of our application at scale. |
+| Tech-R-8 | The app is susceptible to cross-site scripting attack. | Sanitize all input taken from users thoroughly and build specific test cases for this attack vector. |
+| Tech-R-9 | The app is susceptible to a PITM attack. | Use public key encryption to verify identities of all parties involved. |
+| Tech-R-10 | The backend application is susceptible to a buffer overflow attack. | Sanitize all input taken from users thoroughly and build specific test cases for this attack vector. |
+| Tech-R-11 | The database is susceptible to a SQL injection attack. | Sanitize all input taken from users thoroughly and build specific test cases for this attack vector. |
 
 ## Effort Estimation
 
