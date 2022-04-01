@@ -15,6 +15,7 @@ The Model encompasses the initial requirements model, risk analysis, technology 
     - [Technical Risks](#technical-risks)
     - [Technical Risk Severity](#technical-risk-severity)
     - [Mitigation Strategy](#mitigation-strategy)
+    - [Mitigation Strategy With Severity](#mitigation-strategy-with-severity)
   - [Effort Estimation](#effort-estimation)
     - [Normal Effort Calculation](#normal-effort-calculation)
     - [Effort Estimation](#effort-estimation-1)
@@ -159,6 +160,21 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 | Tech-R-9 | The app is susceptible to a PITM attack. | Use public key encryption to verify identities of all parties involved. |
 | Tech-R-10 | The backend application is susceptible to a buffer overflow attack. | Sanitize all input taken from users thoroughly and build specific test cases for this attack vector. |
 | Tech-R-11 | The database is susceptible to a SQL injection attack. | Sanitize all input taken from users thoroughly and build specific test cases for this attack vector. |
+
+### Mitigation Strategy With Severity
+| **ID** | **Technical Risk** | **Bus-Mkt** | **Bus-Usrs** | **Bus-Advt** | **Bus-Val** | **Mitigation** |
+| ------ | ------------------ | ----------- | ------------ | ------------ | ----------- | -------------- |
+| Tech-R-1 | Limited experience developing mobile applications. | M | VH | H | H | Choose widely used tools and technologies to help ease the process of finding help and learning new technologies. |
+| Tech-R-2 | Limited experience in developing AI. | H | - | - | VH | Partner with AI companies who have specialties in this area and can provide us AI services. |
+| Tech-R-3 | Limited experience implementing third-party APIs. | M | - | - | M | Try to use API services from as few different sources so that the services we do use are more standardized. |
+| Tech-R-4 | Limited experience in developing secure software. | H | - | - | H | Budget extra time to deal with developing and testing security. |
+| Tech-R-5 | Wide scope of app makes testing very complicated. | - | M | H | - | Partner with vendors where possible to make sure the scope of our project is achievable. |
+| Tech-R-6 | Limited experience developing advertising space. | - | H | VH | H | Set aside time for training and study how other industries use the data they generate to target potential customers. |
+| Tech-R-7 | The application architecture, implementation, or chosen technologies cannot scale to meet demand. | H | - | L | - | Build tools to generate realistic traffic and help test the limits of our application at scale. |
+| Tech-R-8 | The app is susceptible to cross-site scripting attack. | M | - | - | M | Sanitize all input taken from users thoroughly and build specific test cases for this attack vector. |
+| Tech-R-9 | The app is susceptible to a PITM attack. | H | - | - | H | Use public key encryption to verify identities of all parties involved. |
+| Tech-R-10 | The backend application is susceptible to a buffer overflow attack. | H | - | - | H | Sanitize all input taken from users thoroughly and build specific test cases for this attack vector. |
+| Tech-R-11 | The database is susceptible to a SQL injection attack. | VH | - | - | H | Sanitize all input taken from users thoroughly and build specific test cases for this attack vector. |
 
 ## Effort Estimation
 
