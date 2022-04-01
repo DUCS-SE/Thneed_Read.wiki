@@ -69,27 +69,6 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 | ---------- | ----------------- |
 | ---------- | ----------------- |
 
-## Technology Plan
-| **Technology** | **Experience Rating** |
-| **Phone App Technologies** |  |
-| iOS | Tutorial |
-| Android | Small Scale |
-| React Native | Small Scale |
-| **Third Party APIs** | |
-| Google Maps | Tutorial |
-| Third Party Payment Providers | None |
-| **Application & Web Development** |
-| HTML 5 | Small Scale |
-| ReactJS | Small Scale |
-| CSS | Small Scale |
-| **Server Technologies** | |
-| Node.js | Tutorial |
-| SQL Server | Small Scale |
-| **IDEs** | |
-| Visual Studio Code | Moderate |
-| Xcode | Tutorial |
-| Android Development Studio | Small Scale |
-
 ## Risk Analysis
 
 ## Effort Estimation
