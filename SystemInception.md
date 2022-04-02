@@ -161,7 +161,7 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 | Tech-R-10 | The backend application is susceptible to a buffer overflow attack. | Sanitize all input taken from users thoroughly and build specific test cases for this attack vector. |
 | Tech-R-11 | The database is susceptible to a SQL injection attack. | Sanitize all input taken from users thoroughly and build specific test cases for this attack vector. |
 
-### Mitigation Strategy With Severity
+<!-- ### Mitigation Strategy With Severity
 | **ID** | **Technical Risk** | **Bus-Mkt** | **Bus-Usrs** | **Bus-Advt** | **Bus-Val** | **Mitigation** |
 | ------ | ------------------ | ----------- | ------------ | ------------ | ----------- | -------------- |
 | Tech-R-1 | Limited experience developing mobile applications. | M | VH | H | H | Choose widely used tools and technologies to help ease the process of finding help and learning new technologies. |
@@ -174,7 +174,7 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 | Tech-R-8 | The app is susceptible to cross-site scripting attack. | M | - | - | M | Sanitize all input taken from users thoroughly and build specific test cases for this attack vector. |
 | Tech-R-9 | The app is susceptible to a PITM attack. | H | - | - | H | Use public key encryption to verify identities of all parties involved. |
 | Tech-R-10 | The backend application is susceptible to a buffer overflow attack. | H | - | - | H | Sanitize all input taken from users thoroughly and build specific test cases for this attack vector. |
-| Tech-R-11 | The database is susceptible to a SQL injection attack. | VH | - | - | H | Sanitize all input taken from users thoroughly and build specific test cases for this attack vector. |
+| Tech-R-11 | The database is susceptible to a SQL injection attack. | VH | - | - | H | Sanitize all input taken from users thoroughly and build specific test cases for this attack vector. | -->
 
 ## Effort Estimation
 
