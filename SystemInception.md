@@ -217,4 +217,4 @@ Assumptions
   - 29.9 months - (140 hours/person month x 20.5 person month)/ 96 hours/month
 
 ## Initial Architecture
-<img src="Images/csci_371_thneed_read_architectural_design.png" alt="Initial Architechture" width=512/>
+<img src="Images/csci_371_thneed_read_architectural_design.png" alt="Initial Architechture" width=1000/>
