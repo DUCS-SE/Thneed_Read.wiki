@@ -46,7 +46,7 @@ The Model encompasses the initial requirements model, risk analysis, technology 
 | Aesthetic Evaluation | As a free user, I want to be able to evaluate the aesthetic qualities of a tree so that I can more accurately evaluate the value of a tree. |
 | Tree Collection | As a premium user, I want to be able to manage my collection of current and former trees.|
 | Projected Growth | As a premium user I want to be able to project future growth and estimate the future value of trees in my collection to help me determine the correct time to harvest. |
-| Offer Tree Service | As an advertiser, I want to be able to offer my services to users and premium users so that I can find new clients. |
+| Offer Tree Service | As an advertiser, I want to be able to offer my services to free users and premium users so that I can find new clients. |
 | Assess Risk | As a premium user, I want to be able to assess the risk of the tree not containing the projected cuts of lumber or value so that I can better assess the potential downside of harvesting a tree. |
 | Moderate Advertisement | As an administrator, I need to be able to moderate advertisements so that I can protect users from fraud or inappropriate material. |
 | Target Advertisement | As an advertiser, I need to be able to target my advertisement to users or premium users as well a types, location, and sizes of jobs so that I can find the clients that suit my business best. |
