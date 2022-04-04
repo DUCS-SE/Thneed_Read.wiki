@@ -15,7 +15,7 @@ The Model encompasses the initial requirements model, risk analysis, technology 
     - [Technical Risks](#technical-risks)
     - [Technical Risk Severity](#technical-risk-severity)
     - [Mitigation Strategy](#mitigation-strategy)
-    - [Mitigation Strategy With Severity](#mitigation-strategy-with-severity)
+    <!-- - [Mitigation Strategy With Severity](#mitigation-strategy-with-severity) -->
   - [Effort Estimation](#effort-estimation)
     - [Normal Effort Calculation](#normal-effort-calculation)
     - [Effort Estimation](#effort-estimation-1)
