@@ -35,7 +35,6 @@ This page is the updated version of the page from our initial System Inception,
 | Label | User Story |
 | ----- | ---------- |
 | Evaluate Tree | As a free user, I would like to evaluate the value from a tree so that I can determine the monetary value for the tree |
-
 | Input Lumber Dimensions | As a premium user, I would like to input the sizes and cuts of lumber so that I can use the raw materials from a scanned tree. |
 | Unit Conversion | As a free user, I need a way to convert the units of measurement in the app so that I can see the amount of raw materials using metric or imperial units. |
 | Market Metrics | As a free user, I need a view of the current market so I can know when the best time to sell will be. |
