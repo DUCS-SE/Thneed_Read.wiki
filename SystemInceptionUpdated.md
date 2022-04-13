@@ -35,27 +35,46 @@ This page is the updated version of the page from our initial System Inception,
 | Label | User Story |
 | ----- | ---------- |
 | Evaluate Tree | As a free user, I would like to evaluate the value from a tree so that I can determine the monetary value for the tree |
-| Input Lumber | As a free user, I would like to input the sizes and cuts of lumber so that I can use the raw materials from a scanned tree. |
+
+| Input Lumber Dimensions | As a premium user, I would like to input the sizes and cuts of lumber so that I can use the raw materials from a scanned tree. |
+
 | Unit Conversion | As a free user, I need a way to convert the units of measurement in the app so that I can see the amount of raw materials using metric or imperial units. |
-| Market Metrics | As a premium user, I need a view of the current market so I can know when the best time to sell will be. |
+
+| Market Metrics | As a free user, I need a view of the current market so I can know when the best time to sell will be. |
+
 | Analytics | As an administrator, I need a way to see statistics for how our app is being using so I can keep people using our app. |
+
 | Advertisments | As an advertiser, I need a way to upload an advertisment so that I can promote my business inside of the app. |
-| Store Scans | As a free user, I need a way to store trees that I have scanned so that I don't need to scan a tree every time I would like to view the details on that tree. Normal users can store a limited number of trees, while premium users can store an umlimited number of trees at a time. |
-| Mark Chopped Trees | As a free user, I need a way to mark a tree as chopped down so that I can differentiate between trees that alive and those that have been fully utilized. |
-| Personal Statistics | As a free user, I need a way to see personal statistics so that I can know at a glance how much raw materials I have produced. |
-| Pre-cut | As a free user, I want to be able to input data on wood I already have and get an estimate on how much its worth. |
+
+| Mark Chopped Trees | As a premium user, I need a way to mark a tree as chopped down so that I can differentiate between trees that alive and those that have been fully utilized. |
+
+| Lumber Estimation | As a premium user, I want to see if I can create specific cuts of lumber out of my tree collection. |
+
 | Aesthetic Evaluation | As a free user, I want to be able to evaluate the aesthetic qualities of a tree so that I can more accurately evaluate the value of a tree. |
+
 | Tree Collection | As a premium user, I want to be able to manage my collection of current and former trees.|
+
 | Projected Growth | As a premium user I want to be able to project future growth and estimate the future value of trees in my collection to help me determine the correct time to harvest. |
+
 | Offer Tree Service | As an advertiser, I want to be able to offer my services to free users and premium users so that I can find new clients. |
+
 | Assess Risk | As a premium user, I want to be able to assess the risk of the tree not containing the projected cuts of lumber or value so that I can better assess the potential downside of harvesting a tree. |
+
 | Moderate Advertisement | As an administrator, I need to be able to moderate advertisements so that I can protect users from fraud or inappropriate material. |
+
 | Target Advertisement | As an advertiser, I need to be able to target my advertisement to users or premium users as well a types, location, and sizes of jobs so that I can find the clients that suit my business best. |
+
 | Resetting Account | As an administrator, I need to be able to assist clients, premium clients and advertisers in resetting their accounts so that we can assist them in account recovery so that they can have the best experience possible. |
+
 | Authenticate Securely | As a free user, premium user advertiser, or administrator I need to authenticate securely to the service so that no malicious or fraudulent actors can impersonate me or the people I do business with. |
+
 | Profile Information | As a free user, premium user, advertiser, or administrator, I need to be able to store profile information so that my interactions with other participants of the service is made easier and more concise. |
+
 | Direct Message | As a free user, premium user, advertiser, or administrator I need to be able to direct message other users to be able to interact or do business with them privately. |
+
 | Pay for Services | As a premium user or advertiser, I need to be able to pay for my service from the app so that it is as painless as possible. |
+
+| Lumber Value Estimation | As a free user, I want to be able to input data on wood I already have and get an estimate on how much it's worth.
 
 ### Use Case Diagram
 The following diagram provides a graphical depiction of the Thneed-Read App requirement model. Functional requirements are represented using a white background and non-functional requirements are represented using a yellow background.
