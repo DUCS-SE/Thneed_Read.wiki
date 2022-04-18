@@ -17,10 +17,7 @@ Sprint 1 of the Thneed-Read project looks at ______. The functionality chosen wi
 | **User Story** | **Description** |
 | -------------- | --------------- |
 | Evaluate Tree  | As a user, I would like to evaluate the value of a tree so that I can determine its monetary value for the tree. |
-| **Evaluate Tree SubTasks** |  |
-|  |  |
-|  |  |
-|  |  |
+| Authenticate Securely | As a user, premium user, advertiser, or administrator I need to authenticate securely to the service so that no malicious or fraudulent actors can impersonate me or the people I do business with. |
 ### Use Case Model
 ### Actor Details
 ### Abuse Cases
