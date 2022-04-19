@@ -23,6 +23,7 @@ Sprint 1 of the Thneed-Read project looks at ______. The functionality chosen wi
 | Authenticate Securely | As a user, premium user, advertiser, or administrator I need to authenticate securely to the service so that no malicious or fraudulent actors can impersonate me or the people I do business with. |
 ### Use Case Model
 <img src="Images/csci_371_thneed_read_sprint_1_use_case.png" alt="Sprint 1 Inception Use Case Diagram" width=512/>
+
 ### Actor Details
 | **Actor** | **Description** |
 | ----- | ----------- |
