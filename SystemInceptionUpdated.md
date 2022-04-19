@@ -26,7 +26,7 @@ This page is the updated version of the page from our initial System Inception,
 ### Product Users
 | User | Description |
 | ---- | ----------- |
-| Free User | The Free User is the free tier level of service. Users will maintain access to basic functions such as tree-estimation services.|
+| Free User | The Free User is the free tier level of service. Free users will maintain access to basic functions such as tree-estimation services.|
 | Premium User |  The Premium User is a paid tier of service. It inherits all the functionality of the Free User and extends it to contain additional features. For example, this additional functionality includes the ability to manage collections of trees and to access up to date market information.
 | Advertiser |  An Advertiser is a user of the system who wants to advertise tree services to Users and Premium Users. However, the Advertiser does not get the role Free User in the system or inherit their use-cases. For a fee they are given access to tools to advertise with more granular specificity and help them identify potential clients amongst the Thneed-Read Free Users and Premium Users.
 | Administrator |  An Administrator of the system is a permissioned user who moderates and assists Free Users, Premium Users, and Advertisers in the successful operation of the system.|
