@@ -37,4 +37,4 @@ Sprint 1 of the Thneed-Read project looks at ______. The functionality chosen wi
 ---
 
 ## Architecture for Sprint 1
-<img src="Images/csci_371_sprint_1_architecture.png" alt="Architecture for Sprint 1" width=512/>
+<img src="Images/csci_371_sprint_1_architecture.png" alt="Architecture for Sprint 1" width=768/>
