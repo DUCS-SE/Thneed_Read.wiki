@@ -1,5 +1,5 @@
 # Thneed-Read - Sprint 1 Inception Model
-Sprint 1 of the Thneed-Read project looks at Volume Estimation and Secure Authentication. The functionality chosen will, while providing a minimum viable product (MVP), allow us to explore ___________________. This page presents the inception model for the sprint.
+Sprint 1 of the Thneed-Read project looks at ______. The functionality chosen will, while providing a minimum viable product (MVP), allow us to explore ___________________. This page presents the inception model for the sprint.
 
 ---
 - [Thneed-Read - Sprint 1 Inception Model](#thneed-read---sprint-1-inception-model)
@@ -29,6 +29,11 @@ Sprint 1 of the Thneed-Read project looks at Volume Estimation and Secure Authen
 | ----- | ----------- |
 | Free User | The Free User is the free tier level of service. Free users will maintain access to basic functions such as tree-estimation services.|
 ### Abuse Cases
+| **Abuse Case** | **Story** |
+| -------------- | --------- |
+| AI Bloat Attack | AS a treat agent I want to submit falsified data in order to bloat the AI's Knowledge base to manipulate tree evaluation reports. |
+| PITM Attack | |
+
 
 ---
 
