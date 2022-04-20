@@ -91,6 +91,8 @@ The following diagram provides a graphical depiction of the Thneed-Read App requ
 | Visual Studio Code | Moderate |
 | Xcode | Tutorial |
 | Android Development Studio | Small Scale |
+| **AI Technologies** |
+| TensorFlow | None |
 
 ## Risk Analysis
 
