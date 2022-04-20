@@ -1,7 +1,0 @@
- - [System Inception](https://github.com/DUCS-SE/Thneed_Read/wiki/SystemInception#thneed_read---system-inception-model)
-   - [Updated System Inception](https://github.com/DUCS-SE/Thneed_Read/wiki/SystemInceptionUpdated) 
- - Sprint 1
-   - [Sprint 1 Inception](https://github.com/DUCS-SE/Thneed_Read/wiki/Sprint1Inception)
-   - [Sprint 1 Elaboration](https://github.com/DUCS-SE/Thneed_Read/wiki/Sprint1Elaboration)
-   - [Sprint 1 Construction]()
- - Sprint 2 
