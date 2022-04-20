@@ -1,5 +1,5 @@
 # Thneed-Read - Sprint 1 Inception Model
-Sprint 1 of the Thneed-Read project looks at ______. The functionality chosen will, while providing a minimum viable product (MVP), allow us to explore ___________________. This page presents the inception model for the sprint.
+Sprint 1 of the Thneed-Read project looks at Secure Authentication and Volume Estimation. The functionality chosen will, while providing a minimum viable product (MVP), allow us to explore application development using ReactJS, a MySQL database and Artificial Intelligence using TensorFlow. This page presents the inception model for the sprint.
 
 ---
 - [Thneed-Read - Sprint 1 Inception Model](#thneed-read---sprint-1-inception-model)
