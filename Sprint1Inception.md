@@ -30,7 +30,7 @@ Sprint 1 of the Thneed-Read project looks at Secure Authentication and Volume Es
 | Free User | The Free User is the free tier level of service. Free users will maintain access to basic functions such as tree-estimation services.|
 ### Abuse Cases
 | **Abuse Case** | **Story** |
-| -------------- | --------- |
+| -------------------- | --------- |
 | AI Bloat Attack | AS a treat agent I want to submit falsified data in order to bloat the AI's Knowledge base to manipulate tree evaluation reports. |
 | PITM Attack | As a threat agent I want to impersonate the server to sit in the middle of a connection for a legitimate user to Thnead Read server to observe for manipulate the data flow. |
 | Client Device Attack | As a threat agent I want to gain access to valid tokens or passwords through attack on the client's mobile device. |
