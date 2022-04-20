@@ -58,8 +58,8 @@ Sprint 1 of the Thneed-Read project looks at Secure Authentication and Volume Es
 ## Risk Analysis
 | **Risk** | **Mitigation** |
 | -------- | -------------- |
-| Limited experience developing mobile applications. | Research and gain experience on relevant mobile technologies (React Native, Android, and iOS) |
-| Limited experience in developing AI. | Research and gain experience on TensorFlow |
+| Limited experience developing mobile applications. | Research and gain experience on relevant mobile technologies (React Native, Android, and iOS). |
+| Limited experience in developing AI. | Research and gain experience on TensorFlow. |
 | Limited experience in developing secure software. | Budget extra time to deal with developing and testing security. |
 
 ---
