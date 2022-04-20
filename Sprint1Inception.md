@@ -9,6 +9,7 @@ Sprint 1 of the Thneed-Read project looks at Secure Authentication and Volume Es
         - [Actor Details](#actor-details)
         - [Abuse Cases](#abuse-cases)
     - [Risk Analysis](#risk-analysis)
+    - [Technology Plan](#technology-plan)
     - [Architecture for Sprint 1](#architecture-for-sprint-1)
 ---
 
