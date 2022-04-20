@@ -1,1 +1,60 @@
 # Thneed-Read - Sprint 1 Elaboration Model 
+Sprint 1 of the Thneed-Read project looks at Secure Authentication and Volume Estimation. The functionality chosen will, while providing a minimum viable product (MVP), allow us to explore application development using ReactJS, a MySQL database and Artificial Intelligence using TensorFlow. This page presents the elaboration model for the sprint.
+
+---
+- [Thneed-Read - Sprint 1 Inception Model](#thneed-read---sprint-1-inception-model)
+    - [Requirements](#requirements)
+        - [Backlog](#backlog)
+        - [Use Case Model](#use-case-model)
+        - [Actor Details](#actor-details)
+    - [Requirements Analysis](#requirements-analysis)
+        - [Evaluate Tree and Volume Estimation Stories](#evaluate-tree-and-volume-estimation-stories)
+            - [Object Analysis (Volume Estimation)](#object-analysis-volume-estimate)
+        - [Authenticate Securely](#authenticate-securely)
+            - [Object Analysis (Authenticate Securely)](#object-analysis-authenticate-securely)
+    - [Design](#design)
+        - [Elaboration Class Diagram](#elaboration-class-diagram)
+        - [Elaboration Architecture](#elaboration-architecture)
+    - [Sprint 1 Acceptance Plan](#sprint-1-acceptance-plan)
+        - [Functionality Tested](#functionality-tested)
+        - [Testing Methodology](#testing-methodology)
+---
+
+## Requirements
+### Sprint Backlog
+| **User Story** | **Description** |
+| -------------- | --------------- |
+| Evaluate Tree  | As a user, I would like to evaluate the value of a tree so that I can determine its monetary value for the tree. |
+| **Evaluate Tree Subtask** |  |
+| Volume Estimation | As a free user, I would like to be able to receive an estimate of the volume of useable wood from a scanned tree. |
+| **End of Evaluate Tree Subtask** |  |
+| Authenticate Securely | As a user, premium user, advertiser, or administrator I need to authenticate securely to the service so that no malicious or fraudulent actors can impersonate me or the people I do business with. |
+### Use Case Model
+<img src="Images/csci_371_thneed_read_sprint_1_use_case.png" alt="Sprint 1 Inception Use Case Diagram" width=768/>
+
+### Actor Details
+| **Actor** | **Description** |
+| ----- | ----------- |
+| Free User | The Free User is the free tier level of service. Free users will maintain access to basic functions such as tree-estimation services.|
+
+---
+
+## Requirements Analysis
+
+### Evaluate Tree and Volume Estimation Stories
+#### Object Analysis (Volume Estimate)
+
+### Authenticate Securely
+#### Object Analysis (Authenticate Securely)
+
+---
+
+## Design
+### Elaboration Class Diagram
+### Elaboration Architecture
+
+--- 
+
+## Sprint 1 Acceptance Plan
+### Functionality Tested
+### Testing Methodology
