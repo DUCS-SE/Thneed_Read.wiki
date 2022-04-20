@@ -32,7 +32,9 @@ Sprint 1 of the Thneed-Read project looks at Secure Authentication and Volume Es
 | **Abuse Case** | **Story** |
 | -------------- | --------- |
 | AI Bloat Attack | AS a treat agent I want to submit falsified data in order to bloat the AI's Knowledge base to manipulate tree evaluation reports. |
-| PITM Attack | |
+| PITM Attack | As a threat agent I want to impersonate the server to sit in the middle of a connection for a legitimate user to Thnead Read server to observe for manipulate the data flow. |
+| Client Device Attack | As a threat agent I want to gain access to valid tokens or passwords through attack on the client's mobile device. |
+| Input Injection Attack | As a threat agent I want to be able to inject input into the system to gain access to secured information or get the system to behave in unaccounted for ways. (Stored XSS, SQL injection, Buffer Overflow) |
 
 
 ---
