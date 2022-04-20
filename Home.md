@@ -7,6 +7,6 @@ The Thneed_Read is an innovative application from the great minds at the Once-le
    - [Updated System Inception](https://github.com/DUCS-SE/Thneed_Read/wiki/SystemInceptionUpdated) 
  - Sprint 1
    - [Sprint 1 Inception](https://github.com/DUCS-SE/Thneed_Read/wiki/Sprint1Inception)
-   - [Sprint 1 Elaboration]()
+   - [Sprint 1 Elaboration](https://github.com/DUCS-SE/Thneed_Read/wiki/Sprint1Elaboration)
    - [Sprint 1 Construction]()
  - Sprint 2 
