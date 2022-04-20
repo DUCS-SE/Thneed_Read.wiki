@@ -39,6 +39,20 @@ Sprint 1 of the Thneed-Read project looks at Secure Authentication and Volume Es
 | Denial of Service Attack | As a threat agent I would like to shut down service provided by the Application Backend Server by either flooding the service with so much traffic that it cannot handle valid user requests or by sending it information that crashes the server. |
 | Brute Force Attack | As a threat agent I have access to a variety of dictionaries that contain potentially valid credentials and I would like to use these tools in order to brute force my way into an essential services or brute force my way into a user account. |
 
+## Technology Plan
+| **Technology** | **Experience Rating** |
+| -------------- | --------------------- |
+| **Phone App Technologies** |
+| iOS | Tutorial |
+| Android | Small Scale |
+| React Native | Small Scale |
+| **Application & Web Development** |
+| ReactJS | Small Scale |
+| **Server Technologies** |
+| Node.js | Tutorial |
+| MySQL | Small Scale |
+| **AI Technologies** |
+| TensorFlow | None |
 
 ---
 
