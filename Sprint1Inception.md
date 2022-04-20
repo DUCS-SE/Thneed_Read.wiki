@@ -33,10 +33,10 @@ Sprint 1 of the Thneed-Read project looks at Secure Authentication and Volume Es
 | **Abuse Case** | **Story** |
 | -------------------- | --------- |
 | AI Bloat Attack | As a treat agent I want to submit falsified data in order to bloat the AI's Knowledge base to manipulate tree evaluation reports. |
-| PITM Attack | As a threat agent I want to impersonate the server to sit in the middle of a connection for a legitimate user to Thnead Read server to observe for manipulate the data flow. |
+| PITM Attack | As a threat agent I want to impersonate the server to sit in the middle of a connection for a legitimate user to Thneed Read server to observe for manipulate the data flow. |
 | Client Device Attack | As a threat agent I want to gain access to valid tokens or passwords through attack on the client's mobile device. |
 | Input Injection Attack | As a threat agent I want to be able to inject input into the system to gain access to secured information or get the system to behave in unaccounted for ways. (Stored XSS, SQL injection, Buffer Overflow) |
-| Reflected XSS Attack | As a threat agent I would I like to send URL's containing malicious code to Thnead Read users and have the Thnead Read web server reflect that malicious code back to the user so that I can execute arbitrary code on users devices. |
+| Reflected XSS Attack | As a threat agent I would I like to send URL's containing malicious code to Thneed Read users and have the Thneed Read web server reflect that malicious code back to the user so that I can execute arbitrary code on users devices. |
 | Denial of Service Attack | As a threat agent I would like to shut down service provided by the Application Backend Server by either flooding the service with so much traffic that it cannot handle valid user requests or by sending it information that crashes the server. |
 | Brute Force Attack | As a threat agent I have access to a variety of dictionaries that contain potentially valid credentials and I would like to use these tools in order to brute force my way into an essential services or brute force my way into a user account. |
 ## Technology Plan
