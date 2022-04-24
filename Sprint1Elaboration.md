@@ -70,4 +70,4 @@ After the completion of Sprint 1 the following functionality of Log in securely 
 * After scan give estimated volume of the useable wood from the tree.
 
 ### Testing Methodology
-An alpha test will be conducted by the developers to verify that each of the functionalities listed are implemented. A test user will be added to the application to test logging in securely. For the tree scan a test a single tree, with a known volume estimation will be used.
+An alpha test will be conducted by the developers to verify that each of the functionalities listed are implemented. A test user will be added to the application to test logging in securely. For the tree scan test a single tree, with a known volume estimation will be used.
