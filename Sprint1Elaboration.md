@@ -63,10 +63,10 @@ Sprint 1 of the Thneed-Read project looks at Secure Authentication and Volume Es
 
 After the completion of Sprint 1 the following functionality of Log in securely and scan a tree will be implemented:
 
-*A user will be able to log in securely
-*Once logged in open camera application.
-*Scan a tree.
-*Add tree to tree collection.
-*After scan give estimated volume of the useable wood from the tree.
+* A user will be able to log in securely
+* Once logged in open camera application.
+* Scan a tree.
+* Add tree to tree collection.
+* After scan give estimated volume of the useable wood from the tree.
 
 ### Testing Methodology
