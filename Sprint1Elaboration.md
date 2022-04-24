@@ -56,5 +56,9 @@ Sprint 1 of the Thneed-Read project looks at Secure Authentication and Volume Es
 --- 
 
 ## Sprint 1 Acceptance Plan
+
 ### Functionality Tested
+
+*Log in securely and scan a tree*
+
 ### Testing Methodology
