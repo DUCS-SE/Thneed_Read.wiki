@@ -1,0 +1,43 @@
+# Thneed-Read - Sprint 1 Construction Model 
+Sprint 1 of the Thneed-Read project looks at Secure Authentication and Volume Estimation. The functionality chosen will, while providing a minimum viable product (MVP), allow us to explore application development using ReactJS, a MySQL database and Artificial Intelligence using TensorFlow. This page presents the construction model for the sprint.
+
+---
+- [Thneed-Read - Sprint 1 Construction Model](#thneed-read---sprint-1-construction-model)
+    - [Requirements](#requirements)
+        - [Backlog](#backlog)
+        - [Use Case Model](#use-case-model)
+        - [Actor Details](#actor-details)
+        - [Login and Evaluate Tree Construction Scenario](#login-and-evaluate-tree-construction-scenario)
+    - 
+---
+
+## Requirements
+### Sprint Backlog
+| **User Story** | **Description** |
+| -------------- | --------------- |
+| Evaluate Tree  | As a user, I would like to evaluate the value of a tree so that I can determine its monetary value for the tree. |
+| **Evaluate Tree Subtask** |  |
+| Volume Estimation | As a free user, I would like to be able to receive an estimate of the volume of useable wood from a scanned tree. |
+| **End of Evaluate Tree Subtask** |  |
+| Authenticate Securely | As a user, premium user, advertiser, or administrator I need to authenticate securely to the service so that no malicious or fraudulent actors can impersonate me or the people I do business with. |
+### Use Case Model
+<img src="Images/csci_371_thneed_read_sprint_1_use_case.png" alt="Sprint 1 Inception Use Case Diagram" width=768/>
+
+### Actor Details
+| **Actor** | **Description** |
+| ----- | ----------- |
+| Free User | The Free User is the free tier level of service. Free users will maintain access to basic functions such as tree-estimation services.|
+
+### Authenticate Securely Construction Scenario
+
+### Evaluate Tree Construction Scenario
+
+---
+## Design
+### Class Design (Static Structural Design)
+
+### User Interface Design
+
+### Data Design
+
+### Component and Deployment Design (Decomposition)
