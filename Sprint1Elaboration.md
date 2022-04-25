@@ -53,6 +53,7 @@ Sprint 1 of the Thneed-Read project looks at Secure Authentication and Volume Es
 
 ## Design
 ### Elaboration Class Diagram
+<img src="Images/elaboration_class_diagram.jpeg" alt="Elaboration Class Diagram" width=768/>
 
 ### Elaboration Architecture
 <img src="Images/csci_371_thneed_read_elaboration_architecture.png" alt="Elaboration Architecture Diagram" width=768/>
