@@ -43,11 +43,11 @@ Sprint 1 of the Thneed-Read project looks at Secure Authentication and Volume Es
 
 ### Evaluate Tree and Volume Estimation Stories
 #### Object Analysis (Volume Estimate)
-<img src="Images\volumecommunicationdiagram.png" alt="Volume Estimation Communication Diagram" width=768>
+<img src="Images\volumecommunicationdiagram.png" alt="Volume Estimation Communication Diagram" width=768/>
 
 ### Authenticate Securely
 #### Object Analysis (Authenticate Securely)
-<img src="Images\authcommunicationdiagram.png" alt="Authenticate Securely Communication Diagram" width=768>
+<img src="Images\authcommunicationdiagram.png" alt="Authenticate Securely Communication Diagram" width=768/>
 
 ---
 
@@ -55,7 +55,7 @@ Sprint 1 of the Thneed-Read project looks at Secure Authentication and Volume Es
 ### Elaboration Class Diagram
 
 ### Elaboration Architecture
-<img src="Images/csci_371_thneed_read_elaboration_architecture.png" alt="Elaboration Architecture Diagram" width=768>
+<img src="Images/csci_371_thneed_read_elaboration_architecture.png" alt="Elaboration Architecture Diagram" width=768/>
 
 --- 
 
