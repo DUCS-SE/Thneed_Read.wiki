@@ -29,10 +29,10 @@ Sprint 1 of the Thneed-Read project looks at Secure Authentication and Volume Es
 | Free User | The Free User is the free tier level of service. Free users will maintain access to basic functions such as tree-estimation services.|
 
 ### Authenticate Securely Construction Scenario
-<img src="Images/csci_371_authenticate_user_construction_scenario.png" alt="Authenticate Securely Construction Scenario" width=768/>
+<img src="Images/csci_371_authenticate_user_construction_scenario.png" alt="Authenticate Securely Construction Scenario" width=1024/>
 
 ### Evaluate Tree Construction Scenario
-<img src="Images/csci_371_volume_estimate_construction_scenario.png" alt="Volume Estimate Construction Scenario" width=768/>
+<img src="Images/csci_371_volume_estimate_construction_scenario.png" alt="Volume Estimate Construction Scenario" width=2048/>
 
 ---
 ## Design
