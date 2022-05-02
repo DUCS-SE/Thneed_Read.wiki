@@ -45,7 +45,7 @@ Login Page
 
 Scan Tree Page
 
-<img src="Images/resultUI.png" alt="Scan Page UI" width=512/>
+<img src="Images/scanUI.png" alt="Scan Page UI" width=512/>
 
 Results View Page
 
