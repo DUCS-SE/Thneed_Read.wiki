@@ -52,5 +52,10 @@ Results View Page
 <img src="Images/resultUI.png" alt="Results Page UI" width=512/>
 
 ### Data Design
+The data for the volume estimation subtask of the tree evaluation task as well as the user login information stored on a MySQL Server.
+
+<img src ="Images/sp1model.png" alt="Data Design" width=512/>
 
 ### Component and Deployment Design (Decomposition)
+
+<img src ="Images/decomp.jpg" alt="Data Design" width=768/>
