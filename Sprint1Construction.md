@@ -41,16 +41,22 @@ Sprint 1 of the Thneed-Read project looks at Secure Authentication and Volume Es
 
 ### User Interface Design
 Login Page
+
 <img src="Images/loginUI.png" alt="Login page UI" width=512/>
 
 Scan Tree Page
-<img src="Images/resultUI.png" alt="Scan Page UI" width=512/>
+
+<img src="Images/scanUI.png" alt="Scan Page UI" width=512/>
 
 Results View Page
+
 <img src="Images/resultUI.png" alt="Results Page UI" width=512/>
 
 ### Data Design
-<img src="Images/unknown (2).png" alt="Data Design" width=1024>
+The data for the volume estimation subtask of the tree evaluation task as well as the user login information stored on a MySQL Server.
+
+<img src ="Images/sp1model.png" alt="Data Design" width=512/>
 
 ### Component and Deployment Design (Decomposition)
-<img src="Images/unknown (1).png" alt="Component and Deployment Design" width=2048>
+
+<img src ="Images/decomp.jpg" alt="Data Design" width=768/>
