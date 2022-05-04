@@ -37,6 +37,7 @@ Sprint 1 of the Thneed-Read project looks at Secure Authentication and Volume Es
 ---
 ## Design
 ### Class Design (Static Structural Design)
+<img src="Images/consruction_class_design.jpg" alt="Class Design Diagram" width=2048/>
 
 ### User Interface Design
 Login Page
@@ -49,5 +50,7 @@ Results View Page
 <img src="Images/resultUI.png" alt="Results Page UI" width=512/>
 
 ### Data Design
+<img src="Images/unknown (2).png" alt="Data Design" width=1024>
 
 ### Component and Deployment Design (Decomposition)
+<img src="Images/unknown (1).png" alt="Component and Deployment Design" width=2048>
